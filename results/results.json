@@ -1,0 +1,14 @@
+{
+  "seeds_per_n": 8,
+  "gap_n4": 0.0,
+  "gap_n12": 0.875,
+  "frac_causal_n4": 0.0,
+  "frac_causal_n12": 0.0729,
+  "top2_share_n12": 1.0,
+  "blackout_frac_causal": 0.0926,
+  "static_frac_causal": 0.1092,
+  "vis_mean_blackout": 2.0,
+  "vis_mean_static": 5.6132,
+  "spearman_vis_credit": 0.0148,
+  "efficiency_max_err": 0.0
+}
